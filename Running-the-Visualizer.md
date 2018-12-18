@@ -13,13 +13,13 @@ Then build the solution (hit F7). Once successful, right click on "Install" on t
 ### 2.1 Preparing the Solution
 To begin, make sure your copies of visualizer and external (both are submodules of BioGears) are up to date. Before you CMake:
 1. Create a folder within your visualizer folder titled "build"
-2. Point the source code and the binaries to the visualizer (refer to image below)
-3. Add paths for usr and the windows external
-a. Click add entry
-b. Specify the name as "CMAKE_PREFIX_PATH"
-c. Specify the type as a path
-d. Enter the path to each folder (usr and windows-vc15-amd64 respectively) as the value
-e. Click OK
+1. Point the source code and the binaries to the visualizer (refer to image below)
+1. Add paths for usr and the windows external
+     1. Click add entry
+     1. Specify the name as "CMAKE_PREFIX_PATH"
+     1. Specify the type as a path
+     1. Enter the path to each folder (usr and windows-vc15-amd64 respectively) as the value
+1. Click OK
 
 [[/Images/image2018-12-17_11-58-27.png|alt=visualizerprefix]]
 
