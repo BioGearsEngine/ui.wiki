@@ -19,7 +19,7 @@ To begin, make sure your copies of visualizer and external (both are submodules 
      1. Specify the name as "CMAKE_PREFIX_PATH"
      1. Specify the type as a path
      1. Enter the path to each folder (usr and windows-vc15-amd64 respectively) as the value
-1. Click OK
+     1. Click OK
 
 [[/Images/image2018-12-17_11-58-27.png|alt=visualizerprefix]]
 
