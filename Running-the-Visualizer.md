@@ -1,11 +1,11 @@
 # Running the Visualizer
 ------------
 ## 1.0) BioGears Core Install
-Set-up starts with your BioGears solution. Make sure you are up to date on master and in Release configuration. Using CMake, set your CMAKE_INSTALL_PREFIX variable  to a writable folder (e.x  "usr" in your BioGears  folder). An example is shown below, but the specific paths you use will depend upon your specific folder setup.
+Set-up starts with your BioGears solution. Make sure you are up to date on master, and that you are set up in Visual Studios in the Release configuration. Using CMake, set your CMAKE_INSTALL_PREFIX variable  to a writable folder (e.x  "usr" in your BioGears  folder). An example is shown below, but the specific paths you use will depend upon your specific folder setup.
 
 [[/Images/image2018-12-17_11-49-42.png|alt=usrfolder]]
 
-Then build the solution (hit F7). Once successful, right click on "Install" on the left hand side of the screen (in the solution explorer as shown below) and build install. Repeat the build of the solution and of install in the debug configuration. Once you have built in both configurations, you are ready to move on to setting up the visualizer solution. 
+Then build the solution (hit F7). Once successful, right click on "Install" on the left hand side of the screen (in the solution explorer as shown below) and build install. Now, repeat the build of the solution and the install in the debug configuration. Once you have built in both configurations, you are ready to move on to setting up the visualizer solution. 
 
 [[/Images/image2018-12-17_11-43-44.png|alt=solutionexplorer]]
 
